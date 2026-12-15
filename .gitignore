@@ -1,0 +1,12 @@
+target/
+node_modules/
+dist/
+build/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.log
+.env
+.env.local
+*.tsbuildinfo
